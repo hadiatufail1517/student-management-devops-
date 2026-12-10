@@ -157,7 +157,7 @@ pipeline {
                              allowEmptyArchive: true
 
             emailext(
-                to: 'YOUR_EMAIL@gmail.com',
+                to: '$DEFAULT_RECIPIENTS',
                 subject: "Build #${env.BUILD_NUMBER} - ${currentBuild.currentResult}",
                 body: """
                     Student Management System
