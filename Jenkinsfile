@@ -104,7 +104,7 @@ pipeline {
                         curl --retry 30 \
                         --retry-delay 2 \
                         --retry-all-errors \
-                        --fail http://localhost:5000
+                        --fail --output /dev/null http://localhost:5000
 
                         docker ps
                     '''
